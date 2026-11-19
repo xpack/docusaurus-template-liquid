@@ -261,7 +261,7 @@ xpm install -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/bu
 git -C ~/Work/{{githubProjectOrganization}}/xbb-helper-xpack.git pull
 xpm link -C ~/Work/{{githubProjectOrganization}}/xbb-helper-xpack.git
 
-xpm run link-deps -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets
+xpm run link-helper -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets
 
 xpm run deep-clean --config darwin-x64 -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets && \
 xpm install --config darwin-x64 -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets && \

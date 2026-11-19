@@ -25,9 +25,9 @@ xpm run docker-prepare --config ${props.platform} -C ~/Work/{{githubProjectOrgan
 <CodeBlock language="sh"> {
 `npm --prefix ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets  install && \\
 xpm install -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets && \\
-xpm run link-deps -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets && \\
+xpm run link-helper -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets && \\
 xpm run docker-prepare --config ${props.platform} -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets && \\
-xpm run docker-link-deps --config ${props.platform} -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets
+xpm run docker-link-helper --config ${props.platform} -C ~/Work/{{githubProjectOrganization}}/{{githubProjectName}}.git/build-assets
 `} </CodeBlock>
 
 </details>
