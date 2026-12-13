@@ -99,6 +99,12 @@ There are no fixed releases.
 Keep the version of `@types/node` in sync with the Node.js version
 specified in `package.json` (currently {{packageEnginesNodeVersion}}).
 {%- endif %}
+{%- if topConfig.permalinkName == 'xpm-lib' %}
+
+Node.js {{packageEnginesNodeVersion}} is the minimum version for the next stable
+release of `xpm`. Do not update to dependency versions which require a
+newer Node.js.
+{%- endif %}
 
 <CommonIncreaseVersion />
 
